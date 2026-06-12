@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pizzaria da Vovó - Contato</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="Logo da Pizzaria da Vovó">
+        </a>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="sobre.html">SOBRE</a></li>
+            <li><a href="cardapio.html">CARDÁPIO</a></li>
+            <li class="active"><a href="contato.html">CONTATO</a></li>
+        </ul>
+    </nav>
+
+    <main class="container-interno">
+        <h1 class="titulo-sessao">Fale Conosco</h1>
+        <p class="subtitulo-sessao">Mande uma mensagem ou faça seu pedido diretamente</p>
+
+        <div class="contato-wrapper">
+            <div class="contato-info">
+                <div class="contato-item">
+                    <h4>Telefone & WhatsApp</h4>
+                    <p>(47) 99670-1424</p>
+                </div>
+                <div class="contato-item">
+                    <h4>Endereço</h4>
+                    <p>Rua Paulo alves do Nascimento 83, Lontras, SC, Brasil</p>
+                    <p>Lontras - PR</p>
+                </div>
+                <div class="contato-item">
+                    <h4>E-mail</h4>
+                    <p>contato@pizzariadavovo.com</p>
+                </div>
+            </div>
+
+            <form class="formulario-contato" action="#" method="POST">
+                <div class="form-group">
+                    <label for="nome">Seu Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem / Pedido</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui sua mensagem ou as pizzas que quer pedir..." required></textarea>
+                </div>
+                <button type="submit" class="btn-principal" style="width: 100%; border-radius: 8px;">Enviar Mensagem</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer-pizzaria">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2 class="footer-logo">Pizzaria da Vovó</h2>
+                <p>As melhores pizzas da cidade, feitas com ingredientes frescos e muito sabor.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Horário</h3>
+                <p>Seg - Qui: 18h às 23h</p>
+                <p>Sex - Dom: 18h às 00h</p>
+            </div>
+            <div class="footer-col">
+                 <h3>Contato</h3>
+                <p>(47) 99670-1424</p>
+                <p>Rua Paulo alves do Nascimento 83, Lontras, SC, Brasil</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Pizzaria da Vovó • Todos os direitos reservados • Guilherme Belon e Leonardo Sobrinho</p>
+        </div>
+    </footer>
+
+</body>
+</html>

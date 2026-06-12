@@ -1,0 +1,388 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 8%;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo img {
+    height: 70px;
+    width: auto;
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    padding: 8px 0;
+}
+
+.navbar a:hover, .navbar li.active a {
+    color: #b31a1a;
+    border-bottom: 3px solid #208a29;
+}
+
+/* HERO SECTION (HOME) */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    min-height: calc(100vh - 100px);
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.titulo-pizzaria-classica {
+    font-family: 'Italiana', serif;
+    font-size: 4rem;
+    font-weight: 400;
+    color: #111;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: #b31a1a;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: rgba(179, 26, 26, 0.3) 0px 8px 24px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-principal:hover {
+    background-color: #208a29;
+    transform: translateY(-3px);
+    box-shadow: rgba(32, 138, 41, 0.3) 0px 8px 24px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px;
+}
+
+/* ESTILIZAÇÃO GERAL DE PÁGINAS INTERNAS */
+.container-interno {
+    padding: 60px 10% 100px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.titulo-sessao {
+    font-family: 'Italiana', serif;
+    font-size: 3rem;
+    text-align: center;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.subtitulo-sessao {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+}
+
+/* PÁGINA: SOBRE */
+.sobre-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre-texto p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #444;
+    text-align: justify;
+}
+
+.sobre-img img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 20px;
+}
+
+/* PÁGINA: CARDÁPIO */
+.cardapio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.pizza-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 4px 16px;
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.pizza-card:hover {
+    transform: translateY(-5px);
+}
+
+.pizza-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.pizza-info {
+    padding: 25px;
+}
+
+.pizza-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.pizza-info p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+    height: 60px;
+    overflow: hidden;
+}
+
+.pizza-preco-entrega {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.preco {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #208a29;
+}
+
+/* PÁGINA: CONTATO */
+.contato-wrapper {
+    display: flex;
+    gap: 50px;
+}
+
+.contato-info {
+    flex: 1;
+}
+
+.contato-item {
+    margin-bottom: 30px;
+}
+
+.contato-item h4 {
+    font-size: 1.1rem;
+    color: #b31a1a;
+    margin-bottom: 5px;
+}
+
+.formulario-contato {
+    flex: 1.5;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 10px 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #208a29;
+}
+
+/* FOOTER */
+.footer-pizzaria {
+    background-color: #208a29;
+    color: #ffffff;
+    padding-top: 60px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 30px 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-logo {
+    font-family: 'Italiana', serif;
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-col h3 {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: #b31a1a;
+}
+
+.footer-col p, .footer-col a, .footer-col li {
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer-col ul {
+    padding: 0;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9rem;
+    color: #ffffff;
+    background-color: #196b20;
+}
+
+/* RESPONSIVIDADE (MEDIA QUERIES) */
+@media (max-width: 968px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+        min-height: auto;
+    }
+
+    .titulo-pizzaria-classica {
+        font-size: 3rem;
+    }
+
+    .sobre-conteudo, .contato-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .sobre-img {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        font-size: 0.9rem;
+    }
+
+    .titulo-pizzaria-classica {
+        font-size: 2.3rem;
+    }
+    
+    .formulario-contato {
+        padding: 20px;
+    }
+}
